@@ -1,0 +1,7 @@
+ultralytics==8.3.240
+PyYAML==6.0.2
+numpy==1.26.4
+opencv-python==4.11.0.86
+
+requests>=2.32.4,<3
+scipy>=1.13,<2

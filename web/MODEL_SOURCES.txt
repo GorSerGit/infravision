@@ -1,0 +1,19 @@
+Веса и источники компонентов
+
+Grounding DINO Tiny
+https://huggingface.co/IDEA-Research/grounding-dino-tiny/tree/a2bb814dd30d776dcf7e30523b00659f4f141c71
+
+SAM 2.1 Hiera Tiny, официальный чекпоинт Meta под именем sam2.1_t.pt
+https://github.com/facebookresearch/sam2
+https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt
+
+MobileNetV3 Large IMAGENET1K_V2
+https://docs.pytorch.org/vision/0.23/models/generated/torchvision.models.mobilenet_v3_large.html
+https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth
+
+DINOv2 Small
+https://huggingface.co/facebook/dinov2-small/tree/ed25f3a31f01632728cabb09d1542f84ab7b0056
+https://github.com/facebookresearch/dinov2
+
+tksh_state.pt и rq_state.pt — головы из эксперимента проекта.
+defect_references.pt — локальный банк эмбеддингов DINOv2. Для подсказок типа дефекта подключите отдельную разрешённую к использованию копию.
